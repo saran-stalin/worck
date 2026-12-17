@@ -74,6 +74,6 @@ Copyright © 2026 @ssharan.27. The code is public so you can read and check it. 
 
 ## Credits
 
-Made by [@ssharan.27](https://www.instagram.com/ssharan.27), built with Claude. Titles use [Montserrat](https://github.com/JulietaUla/Montserrat), under the [SIL Open Font License](licenses/Montserrat-OFL.txt).
+Made by [@ssharan.27](https://www.instagram.com/ssharan.27). Titles use [Montserrat](https://github.com/JulietaUla/Montserrat), under the [SIL Open Font License](licenses/Montserrat-OFL.txt).
 
 Worck is not connected with Google, Adobe, Anthropic, OpenAI or the other companies whose apps it mentions.
